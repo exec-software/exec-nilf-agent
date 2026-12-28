@@ -10,7 +10,6 @@ include(GNUInstallDirs)
 add_executable(nilagent main.cpp)
 nil_apply_version(nilagent)
 target_compile_features(nilagent PRIVATE cxx_std_17)
-target_include_directories(nilagent PRIVATE "${CMAKE_CURRENT_SOURCE_DIR}")
 
 find_package(Threads REQUIRED)
 target_link_libraries(nilagent PRIVATE Threads::Threads)
